@@ -10,8 +10,6 @@ $conn = mysqli_connect($server, $username, $password, $database); # connection s
 if (mysqli_connect_errno()) {
     echo "connection failed:" . mysqli_connect_error();  # check connection if connected or not
 
-} else {
-    echo "connected";
 }
 
 ?>

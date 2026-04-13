@@ -1,9 +1,6 @@
 <?php
-
-session_Start();
+session_start();
 session_destroy();
-echo '<script>alert("logout");
-        window.location.href="login.php";
-        </script>';
-
+header("Location: login.php");
+exit();
 ?>
